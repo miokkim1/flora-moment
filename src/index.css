@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #7d5458;
+  --color-on-primary: #fff7f7;
+  --color-primary-container: #fdc7cb;
+  --color-on-primary-container: #4f2c30;
+  --color-secondary: #665e55;
+  --color-tertiary: #685a73;
+  --color-background: #fcf9f5;
+  --color-surface: #fcf9f5;
+  --color-surface-container-low: #f6f3ef;
+  --color-surface-container-highest: #e4e2dc;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-surface: #32332f;
+  --color-outline-variant: #b3b2ac;
+
+  --font-serif: "Noto Serif", ui-serif, Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-sans;
+  }
+}
+
+.serif-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+}
+
+.glass-nav {
+  @apply bg-white/80 backdrop-blur-xl border-b border-black/5;
+}
+
+.asymmetric-leaf-tl-br {
+  border-top-left-radius: 3rem;
+  border-bottom-right-radius: 3rem;
+}
+
+.asymmetric-leaf-tr-bl {
+  border-top-right-radius: 3rem;
+  border-bottom-left-radius: 3rem;
+}
